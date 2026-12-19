@@ -13,3 +13,5 @@ Bounty: https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-com
 ```bash
 python3 main.py
 ```
+
+The line lands in `$MAKEFUN_OUTPUT_DIR/entry.txt`, or `/output/entry.txt` when that variable is unset.
